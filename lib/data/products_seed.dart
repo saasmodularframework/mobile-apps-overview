@@ -7,7 +7,7 @@ class SeedProduct {
   List<String> get tagList => tags.split(' ');
 }
 
-const int kOriginalProducts = 16;
+const int kOriginalProducts = 18;
 const List<SeedProduct> seedProducts = [
   SeedProduct('STICKY-TIMETABLE', '™', '2.6', null, 'REACT FLUTTER ANDROID SWIFTUI DOTNET', 'pinned weekly schedule view for lectures, shifts and cron appointments'),
   SeedProduct('SERVERSIDE-UTILITY', '™', '1.0', 2026, 'REACT IOS ANDROID', 'server-side workers for batch jobs, message queues and scheduled tasks'),
@@ -24,6 +24,8 @@ const List<SeedProduct> seedProducts = [
   SeedProduct('AR-REPAIR-APPLICATION', '™', '1.0', 2021, 'IOS ANDROID', 'real-time augmented reality hardware overlays and spatial annotations'),
   SeedProduct('API DEPLOYMENT', '', '2.7', 2021, 'IOS REACT FLUTTER ANDROID DOTNET SERVICES SERVERLESS', 'automated API deployments across dedicated containers and serverless runtimes'),
   SeedProduct('TERRAIN-BLUEPRINTS', '™', '1.0', 2026, 'REACT-NATIVE FLUTTER ANDROID IOS BLAZOR', 'dispersion analysis of application metrics: variance, standard deviation and spread per platform'),
+  SeedProduct('BYTE-COMBINATORICS', '™', '1.0', 2026, 'REACT-NATIVE FLUTTER ANDROID IOS BLAZOR', 'combinatorial analysis of byte sequences: permutations, combinations and encoding space per platform'),
+  SeedProduct('COMBINATORICS-PARADOXES', '™', '1.0', 2026, 'REACT-NATIVE FLUTTER ANDROID IOS BLAZOR', 'worked combinatorics and probability paradoxes: birthday, pigeonhole and Monty Hall cases per platform'),
   SeedProduct('TEMPLATE MODULE 15', '', '2.0', 2026, 'REACT FLUTTER ANDROID SWIFTUI DOTNET', 'template module description'),
   SeedProduct('TEMPLATE MODULE 16', '', '2.0', 2026, 'REACT FLUTTER ANDROID SWIFTUI DOTNET', 'template module description'),
   SeedProduct('TEMPLATE MODULE 17', '', '2.0', 2026, 'REACT FLUTTER ANDROID SWIFTUI DOTNET', 'template module description'),

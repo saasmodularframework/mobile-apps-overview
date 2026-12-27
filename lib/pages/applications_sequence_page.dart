@@ -41,7 +41,7 @@ class ApplicationsSequencePage extends StatelessWidget {
             const SizedBox(height: 16),
             const _Section('Applications by first year', child: _ApplicationsTimeline()),
             const SizedBox(height: 16),
-            const _Section('Images 01\u201315', child: SizedBox(height: 330, child: SequenceImageCards())),
+            const _Section('Images 01\u201318', child: SizedBox(height: 330, child: SequenceImageCards())),
             const SizedBox(height: 24),
           ],
         ),

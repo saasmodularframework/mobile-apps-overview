@@ -16,6 +16,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mobile-apps-server.vercel.app/geometry</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mobile-apps-server.vercel.app/services</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -61,12 +66,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mobile-apps-server.vercel.app/applications-sequence</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mobile-apps-server.vercel.app/terms-of-use</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mobile-apps-server.vercel.app/third-party-ads</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/image-glossary</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -141,132 +156,197 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -946,1302 +1026,1952 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/double-entry-ledger/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/terrain-blueprints/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/invoice-generator/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/byte-combinatorics/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/kpi-telemetry-grid/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/combinatorics-paradoxes/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/timezone-scheduler/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-15/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/contact-graph-crm/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-16/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/shared-queue-inbox/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-17/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/usage-meter-billing/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-18/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/warehouse-stock-api/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-19/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/event-stream-board/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-20/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/build-pipelines/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-21/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/funnel-analytics/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-22/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/schema-builder/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-23/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/encrypted-vault/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-24/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/threaded-chat-bus/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-25/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/catalog-index-ui/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-26/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/ticket-router/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-27/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/portfolio-viewer/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-28/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/dag-workflow-engine/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-29/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/signatures/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-30/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/access-control/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-31/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/booking-calendar-api/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-32/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/seatmap-allocator/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-33/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/routing-dispatch-api/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-34/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/notification-dispatcher/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-35/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/index-engine/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-36/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/java-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/java-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/react-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/react-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/ios-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/ios-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/flutter-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/flutter-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/node-js-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/node-js-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/augmented-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/augmented-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/webserver-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/webserver-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/virtual-reality-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/virtual-reality-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/blazor-application</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/blazor-application</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mobile-apps-server.vercel.app/p/localization-pipeline/application-extensions</loc>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-37/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-38/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-39/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-40/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-41/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-42/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-43/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-44/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-45/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-46/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-47/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-48/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-49/application-extensions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/java-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/react-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/ios-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/flutter-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/node-js-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/augmented-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/webserver-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/virtual-reality-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/blazor-application</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/p/template-module-50/application-extensions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2446,6 +3176,56 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-41</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-42</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-43</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-44</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-45</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-46</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-47</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-48</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-49</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/services/instance-50</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mobile-apps-server.vercel.app/case-studies/instance-01</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2642,6 +3422,56 @@
   </url>
   <url>
     <loc>https://mobile-apps-server.vercel.app/case-studies/instance-40</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-41</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-42</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-43</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-44</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-45</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-46</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-47</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-48</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-49</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mobile-apps-server.vercel.app/case-studies/instance-50</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

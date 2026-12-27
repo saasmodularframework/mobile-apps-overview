@@ -85,6 +85,8 @@ final List<HistoryEntry> kHistory = [
   _fromSeed('vr-repair-application', 'vr-repair-application'),
   _fromSeed('ar-repair-application', 'ar-repair-application'),
   _fromSeed('terrain-blueprints', 'terrain-blueprints'),
+  _fromSeed('byte-combinatorics', 'byte-combinatorics'),
+  _fromSeed('combinatorics-paradoxes', 'combinatorics-paradoxes'),
 ];
 
 int get historyFirstYear => kHistory.map((e) => e.startYear).reduce((a, b) => a < b ? a : b);
@@ -124,6 +126,8 @@ double historyTitleSize(HistoryEntry e, {double min = 15, double max = 24}) {
 
 String historyImageAsset(HistoryEntry e) {
   final slug = e.productSlug;
+  final own = kApplicationGlossaryNumbers[slug];
+  if (own != null) return glossaryImagePath(own);
   final seed = slug == null ? -1 : seedProducts.indexWhere((p) => p.slug == slug);
   final i = seed >= 0 ? seed : kHistory.indexOf(e);
   return glossaryImagePath((i % kOriginalProducts) + 1);
