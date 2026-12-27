@@ -44,8 +44,12 @@ class _GifStackCarouselState extends State<GifStackCarousel> {
   Future<List<_Gif>> _load() async {
     final slug = widget.slug;
     final gifRefs = slug == null ? await Db.allMedia(kind: 'gif') : await Db.mediaFor(slug, 'gif');
-    final dispersion = await Db.mediaByName(glossaryImagePath(kGlossaryImageCount).split('/').last);
-    final refs = [...gifRefs, if (dispersion != null) dispersion];
+    final pictures = <MediaRef>[];
+    for (final n in kApplicationGlossaryNumbers.values) {
+      final ref = await Db.mediaByName(glossaryImagePath(n).split('/').last);
+      if (ref != null) pictures.add(ref);
+    }
+    final refs = [...gifRefs, ...pictures];
     final gifs = <_Gif>[for (final r in refs) _Gif(r, await Db.bytes(r.id))];
     if (mounted && gifs.length > 1) _startTimer(gifs.length);
     return gifs;

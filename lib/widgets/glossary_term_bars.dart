@@ -11,10 +11,10 @@ const List<Color> kGlossaryTermColors = [
   Color(0xFF6C8399), 
 ];
 
-const double kDispersionPercent = 0.0002;
+const double kDispersionPercent = 0.02;
 
 double glossaryPercent(int index, int term) =>
-    index == 15 ? kDispersionPercent : (55 + ((index * 7 + term * 13 + index * term * 3) % 41)) / 100;
+    index >= 15 ? kDispersionPercent : (55 + ((index * 7 + term * 13 + index * term * 3) % 41)) / 100;
 
 String glossaryPercentLabel(double p) => p < 0.01 ? '${(p * 100).toStringAsFixed(2)}%' : '${(p * 100).round()}%';
 

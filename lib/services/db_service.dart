@@ -28,6 +28,7 @@ class Db {
     );
     await _seedIfEmpty(d);
     await _refreshImages(d);
+    await _syncSeedPages(d);
     return d;
   }
 
@@ -96,7 +97,11 @@ class Db {
 
     for (var n = 1; n <= kGlossaryImageCount; n++) {
       final path = glossaryImagePath(n);
-      jpgs[path.split('/').last] = await _asset(path);
+      try {
+        jpgs[path.split('/').last] = await _asset(path);
+      } catch (e) {
+        debugPrint('Missing picture $path: $e');
+      }
     }
     final videos = <String, Uint8List>{
       'reel.mp4': await _asset('assets/videos/reel.mp4'),
@@ -114,29 +119,67 @@ class Db {
 
       final b = txn.batch();
       for (var i = 0; i < seedProducts.length; i++) {
-        final s = seedProducts[i];
-        b.insert('pages', {
-          'slug': s.slug,
-          'position': i,
-          'title': s.name,
-          'mark': s.mark,
-          'version': s.version,
-          'start_year': s.startYear,
-          'summary': s.purpose[0].toUpperCase() + s.purpose.substring(1),
-          'body': seedBody(s),
-          'updated': now,
-        });
-        for (final t in s.tagList) {
-          b.insert('page_tags', {'slug': s.slug, 'tag': t});
-        }
-
-        for (var k = 0; k < gifIds.length; k++) {
-          b.insert('page_media', {'slug': s.slug, 'media_id': gifIds[(k + i) % gifIds.length], 'position': k});
-        }
-        b.insert('page_media', {'slug': s.slug, 'media_id': jpgIds[i % jpgIds.length], 'position': 0});
-        b.insert('page_media', {'slug': s.slug, 'media_id': videoIds[i % videoIds.length], 'position': 0});
+        _addPage(b, i, now, gifIds, jpgIds.isEmpty ? null : jpgIds[i % jpgIds.length], videoIds);
       }
       await b.commit(noResult: true);
+    });
+  }
+
+  static void _addPage(Batch b, int i, int now, List<int> gifIds, int? jpgId, List<int> videoIds) {
+    final s = seedProducts[i];
+    b.insert('pages', {
+      'slug': s.slug,
+      'position': i,
+      'title': s.name,
+      'mark': s.mark,
+      'version': s.version,
+      'start_year': s.startYear,
+      'summary': s.purpose[0].toUpperCase() + s.purpose.substring(1),
+      'body': seedBody(s),
+      'updated': now,
+    });
+    for (final t in s.tagList) {
+      b.insert('page_tags', {'slug': s.slug, 'tag': t});
+    }
+    for (var k = 0; k < gifIds.length; k++) {
+      b.insert('page_media', {'slug': s.slug, 'media_id': gifIds[(k + i) % gifIds.length], 'position': k});
+    }
+    if (jpgId != null) b.insert('page_media', {'slug': s.slug, 'media_id': jpgId, 'position': 0});
+    b.insert('page_media', {'slug': s.slug, 'media_id': videoIds[i % videoIds.length], 'position': 0});
+  }
+
+  static Future<void> _syncSeedPages(Database d) async {
+    Future<List<int>> ids(String kind) async => [
+          for (final r in await d.query('media', columns: ['id'], where: 'kind = ?', whereArgs: [kind], orderBy: 'name'))
+            r['id'] as int,
+        ];
+    final gifIds = await ids('gif');
+    final videoIds = await ids('mp4');
+    final known = {for (final r in await d.query('pages', columns: ['slug'])) r['slug'] as String};
+    final now = DateTime.now().millisecondsSinceEpoch;
+
+    await d.transaction((txn) async {
+      final b = txn.batch();
+      for (var i = 0; i < seedProducts.length; i++) {
+        final slug = seedProducts[i].slug;
+        if (known.contains(slug)) {
+          b.update('pages', {'position': i}, where: 'slug = ?', whereArgs: [slug]);
+        } else {
+          _addPage(b, i, now, gifIds, null, videoIds);
+        }
+      }
+      await b.commit(noResult: true);
+
+      for (final e in kApplicationGlossaryNumbers.entries) {
+        final name = glossaryImagePath(e.value).split('/').last;
+        final rows = await txn.query('media', columns: ['id'], where: 'name = ?', whereArgs: [name], limit: 1);
+        if (rows.isEmpty) continue;
+        await txn.delete('page_media',
+            where: "slug = ? AND position = 0 AND media_id IN (SELECT id FROM media WHERE kind = 'jpg')",
+            whereArgs: [e.key]);
+        await txn.insert('page_media', {'slug': e.key, 'media_id': rows.first['id'], 'position': 0},
+            conflictAlgorithm: ConflictAlgorithm.replace);
+      }
     });
   }
 

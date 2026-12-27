@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 
+import '../data/glossary_images.dart';
 import '../data/products_seed.dart';
 import '../routes.dart';
 import '../theme/app_theme.dart';
@@ -108,13 +109,15 @@ class _Slide extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = product;
     final tags = p.tagList.take(4).toList();
+    final picture = kApplicationGlossaryNumbers[p.slug];
     return Semantics(
       button: true,
       label: '${p.name}${p.mark}',
       child: AppTap(
         onTap: () => navigate(context, Routes.page(p.slug)),
         child: AppFrame(
-          child: Column(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Expanded(child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(children: [
@@ -126,7 +129,17 @@ class _Slide extends StatelessWidget {
               const SizedBox(height: 8),
               Wrap(spacing: 6, runSpacing: 6, children: [for (final t in tags) AppTag(t)]),
             ],
-          ),
+          )),
+          if (picture != null) ...[
+            const SizedBox(width: 10),
+            Image.asset(
+              glossaryImagePath(picture),
+              width: 96,
+              fit: BoxFit.cover,
+              errorBuilder: (_, _, _) => const SizedBox.shrink(),
+            ),
+          ],
+          ]),
         ),
       ),
     );
