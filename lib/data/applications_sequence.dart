@@ -28,8 +28,8 @@ const List<AppSequenceEntry> kApplicationsSequence = [
   AppSequenceEntry('vr-repair-application™', 2021, 2026),
   AppSequenceEntry('ar-repair-application™', 2021, 2026),
   AppSequenceEntry('terrain-blueprints™', 2026, 2026),
-  AppSequenceEntry('byte-combinatorics™', 2026, 2026),
-  AppSequenceEntry('combinatorics-paradoxes™', 2026, 2026),
+  AppSequenceEntry('vr-byte-combinatorics™', 2026, 2026),
+  AppSequenceEntry('vr-parse-trees-combinatorics™', 2026, 2026),
 ];
 
 List<AppSequenceEntry> startedIn(int year) => [for (final a in kApplicationsSequence) if (a.from == year) a];

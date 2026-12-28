@@ -9,10 +9,11 @@ String glossaryImagePath(int number) {
   return '$kGlossaryImageDir/${file.toString().padLeft(2, '0')}.$kGlossaryImageExt';
 }
 
+/// Applications with their own glossary picture: 16 = 17.jpg, 17 = 18.jpg, 18 = 19.jpg.
 const Map<String, int> kApplicationGlossaryNumbers = {
   'terrain-blueprints': 16,
-  'byte-combinatorics': 17,
-  'combinatorics-paradoxes': 18,
+  'vr-byte-combinatorics': 17,
+  'vr-parse-trees-combinatorics': 18,
 };
 
 String? glossaryTitle(int index) {
