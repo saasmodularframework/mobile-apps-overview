@@ -85,8 +85,8 @@ final List<HistoryEntry> kHistory = [
   _fromSeed('vr-repair-application', 'vr-repair-application'),
   _fromSeed('ar-repair-application', 'ar-repair-application'),
   _fromSeed('terrain-blueprints', 'terrain-blueprints'),
-  _fromSeed('byte-combinatorics', 'byte-combinatorics'),
-  _fromSeed('combinatorics-paradoxes', 'combinatorics-paradoxes'),
+  _fromSeed('vr-byte-combinatorics', 'vr-byte-combinatorics'),
+  _fromSeed('vr-parse-trees-combinatorics', 'vr-parse-trees-combinatorics'),
 ];
 
 int get historyFirstYear => kHistory.map((e) => e.startYear).reduce((a, b) => a < b ? a : b);

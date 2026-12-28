@@ -148,6 +148,8 @@ class Db {
     b.insert('page_media', {'slug': s.slug, 'media_id': videoIds[i % videoIds.length], 'position': 0});
   }
 
+  /// Adds seed pages that an existing database lacks, keeping edited text,
+  /// and gives each application in [kApplicationGlossaryNumbers] its picture.
   static Future<void> _syncSeedPages(Database d) async {
     Future<List<int>> ids(String kind) async => [
           for (final r in await d.query('media', columns: ['id'], where: 'kind = ?', whereArgs: [kind], orderBy: 'name'))
